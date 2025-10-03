@@ -1,21 +1,19 @@
-# Python
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python server
+server/.venv/
+server_cache/
+server/server_cache/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.db
-*.sqlite3
 
-# Virtual environment
-.venv/
-env/
-venv/
-
-# Environment variables
-.env
-
-# System files
+# OS
+.DS_Store
 Thumbs.db
-nuln
+
+node_modules
 
 nul
