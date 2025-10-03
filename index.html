@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WidgetCo Incident Warroom</title>
+    <style>
+      body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b1020;color:#e6f1ee;margin:0}
+      header{padding:16px 24px;background:#0f1530;border-bottom:1px solid #1d2445}
+      main{padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+      section{background:#0f1530;border:1px solid #1d2445;border-radius:12px;padding:16px;min-height:140px}
+      h2{font-size:18px;margin:0 0 12px 0;color:#a7ffdd}
+      small{color:#8fa3b6}
+      ul{padding-left:18px;margin:8px 0}
+      li{margin:4px 0}
+      code{background:#0b1020;padding:2px 6px;border-radius:6px}
+      .full{grid-column:1/-1}
+      .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+      .tile{background:#0b1020;border:1px solid #1d2445;border-radius:10px;padding:12px}
+      .num{font-size:32px;font-weight:700;color:#a7ffdd}
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>WidgetCo Incident Warroom</h1>
+    </header>
+    <main>
+      <section class="grid full">
+        <div class="tile"><div>CURRENT FOCUS</div><div id="focus" class="num">—</div><small>Gemini narrative summary</small></div>
+        <div class="tile"><div>EVENTS INGESTED</div><div id="eventsCount" class="num">0</div><small>Correlated log and artefact entries</small></div>
+        <div class="tile"><div>INDICATORS OF COMPROMISE</div><div id="iocsCount" class="num">0</div><small>Unique IOCs</small></div>
+      </section>
+
+      <section class="full">
+        <h2>Timeline</h2>
+        <ul id="timeline"></ul>
+      </section>
+      <section>
+        <h2>Events</h2>
+        <ul id="events"></ul>
+      </section>
+      <section>
+        <h2>IOCs</h2>
+        <ul id="iocs"></ul>
+      </section>
+      <section class="full">
+        <h2>DFIR Report</h2>
+        <pre id="report" style="white-space:pre-wrap"></pre>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+  </html>
+

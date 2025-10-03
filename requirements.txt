@@ -1,0 +1,68 @@
+# Python requirements for WidgetCo Incident WarRoom (backend + utilities)
+
+# Core API
+fastapi==0.118.0
+uvicorn==0.37.0
+starlette==0.48.0
+python-dotenv==1.1.1
+aiofiles==24.1.0
+
+# Data parsing / analysis
+pandas==2.3.3
+numpy==2.3.3
+openpyxl==3.1.5
+beautifulsoup4==4.14.2
+email-normalize==2.0.0
+python-multipart==0.0.20
+networkx==3.5
+scikit-learn==1.7.2
+scipy==1.16.2
+
+# NLP / stylometry (lightweight use)
+textblob==0.19.0
+nltk==3.9.2
+regex==2025.9.18
+tqdm==4.67.1
+
+# Reporting / rendering helpers
+Jinja2==3.1.6
+Markdown==3.9
+rich==14.1.0
+pdfkit==1.0.0
+
+# Networking / DNS for email normalization
+aiodns==3.5.0
+pycares==4.11.0
+cffi==2.0.0
+
+# Pydantic
+pydantic==2.11.9
+pydantic_core==2.33.2
+annotated-types==0.7.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+
+# Timezones & locale helpers
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+
+# HTTP server deps brought by uvicorn
+h11==0.16.0
+httptools==0.6.4
+websockets==15.0.1
+click==8.3.0
+watchfiles==1.1.0
+PyYAML==6.0.3
+idna==3.10
+sniffio==1.3.1
+soupsieve==2.8
+MarkupSafe==3.0.3
+Pygments==2.19.2
+mdurl==0.1.2
+
+# Note: Install these from the repo root for convenience:
+#   python -m venv .venv
+#   .\.venv\Scripts\activate
+#   pip install -r requirements.txt
+# Then start API from server/:  uvicorn app.main:app --reload --port 8000
